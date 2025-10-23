@@ -69,7 +69,7 @@ To update the Kustom Checkout module for OXID 7 perform the following steps:
 * Call up the plugin under Extensions → Modules. 
 * Deactivate the plugin and activate it again. 
 
-## 4. Configuration
+## 4. Configuration of the module
 ### 4.1 Kustom menu
 
 In the eShop Admin main menu a new section “Kustom” appears on the left with several submenu entries. 
@@ -78,7 +78,7 @@ In the eShop Admin main menu a new section “Kustom” appears on the left with
 ### 4.2 General
 
 For a detailed description of the various settings please refer to the tooltips [?] in the backend. 
-![general menue](https://wiki.fatchip.de/_media/public/kustom_general_en.png)
+![Configuration: General](https://wiki.fatchip.de/_media/public/kustom_general_en.png)
 |   |   |
 |---|---|
 | Mode: | Choose between Playground (test operation) and Live (productive operation). Switch to productive only after successful integration tests and consultation with your Kustom Integration Manager. | 
@@ -101,13 +101,13 @@ For a detailed description of the various settings please refer to the tooltips 
 | URL for Cancellation rights - mandatory: | Enter the URL to your website page with explanation of the right of withdrawal. | 
 | URL for Shipping details - mandatory: | Enter the URL to your shipping details. | 
 
-## 4.3 Configuration
+### 4.3 Configuration
 
 On this page you can configure the Kustom Checkout-specific settings. 
 
 For a detailed description of the various settings please refer to the tooltips [?]. 
 
-![configuration menue](https://wiki.fatchip.de/_media/public/kustom_config_en.png)
+![Configuration: configuration](https://wiki.fatchip.de/_media/public/kustom_config_en.png)
 
 |   |   |
 |---|---|
@@ -133,8 +133,8 @@ For a detailed description of the various settings please refer to the tooltips 
 | URL for Shipping details - mandatory | : These shipping notes will be displayed to the customer on the “Thank you” page after order completion.  |
 
 
-## 4.4 Design Settings
-![Design settings menue](https://wiki.fatchip.de/_media/public/kustom_design_en.png)
+### 4.4 Design Settings
+![Configuration: Design settings](https://wiki.fatchip.de/_media/public/kustom_design_en.png)
 
 Here you can configure the design settings for use with the Kustom module for the OXID eShop. For a detailed description of the various settings please refer to the tooltips [?]. 
 
@@ -150,5 +150,46 @@ Here you can configure the design settings for use with the Kustom module for th
 | Link: | Color of the links inside the Kustom Checkout IFrame | 
 | Border Radius: | With this setting you can determine the degree of rounding of the border of the Kustom Checkout IFrame. Tip: Click one of the color fields to open a convenient color-picker so that the hexadecimal color code is automatically entered. The radius setting immediately affects the input field itself so you can see how the chosen radius will look in the frontend. | 
 
+### 4.5 External Payment Methods
+Within the Kustom Checkout iframe, you have the option to integrate additional external payment methods alongside the standard Kustom payment types.
 
+![Configuration: External Payment Methods](https://wiki.fatchip.de/_media/public/kustom_extpay_en.png)
+
+#### External Payment Methods
+The Kustom Checkout and Kustom Payments module for the OXID eShop already includes implementations for the following external payment methods, which are part of the standard functionality of the OXID eShop:
+
+* Cash on delivery
+* Prepayment (advance payment)
+
+This means, for example, if you activate "Cash on delivery" as an external payment method, your customers can start the Kustom Checkout in the shop frontend and select "Cash on delivery" directly as a payment option within the Kustom Checkout iframe. The advantage is that even in the case of a guest order with cash on delivery, the address data is automatically pre-filled if:
+
+a) the customer's browser is recognized again by Kustom via cookie after a previous Kustom purchase was made with this browser — OR —
+
+b) the customer is recognized by Kustom after entering their email address and postal code, having already made a Kustom purchase in the same or any other shop using these details.
+
+Further external payment methods can be added via modules. See the chapter "Modules for External Payment Methods."
+
+#### Modules for External Payment Methods
+The following modules can be used together with the present Kustom Checkout and Kustom Payments module for the OXID eShop:
+* Amazon Pay & Login 4 OXID by best it GmbH & Co. KG
+* PayPal module by OXID eSales AG
+
+Both modules provide functionality that allows you to activate Amazon Pay or PayPal as "External Payment Methods" in your online shop.
+
+#### Custom External Payment Methods
+Furthermore, developers have the option to add additional external payment methods to the predefined payment types at the module level. Please note that these may need to comply with agreements between you and Kustom. The integrations included in the scope of the present Kustom Checkout and Kustom Payments module for the OXID eShop for Prepayment, Cash on Delivery, Amazon Pay, and PayPal can serve as templates.
+Extend the Controllers/KustomOrderController.php and add the corresponding actions for your new payment methods in the method KustomExternalPayment(). Also, add the name of your new payment method by extending Core/KustomConsts.php in the method getKustomExternalPaymentNames(). Only names approved by Kustom may be used. If interested, please contact your Kustom Integration Manager.
+
+#### Settings for External Payment Methods
+Under the menu item "External Payment Methods," all payment types that you have set up and activated in the Shop Settings → Payment Methods section will be listed. For each payment type, you can now make the following settings:
+
+|   |   |
+|---|---|
+| Payment Method | Assign this external payment method to one of the predefined payment types. Additional payment types can be added by developers in this list; see chapter: "Adding Custom External Payment Methods." |
+| External Payment Method |Use this toggle to activate this payment method as an external payment method for Kustom Checkout. If active, the customer can select this payment method from the list in the Kustom Checkout iframe.|
+|In Language: | Store corresponding image URIs for each shop language. Select the respective language from the drop-down "In Language." |
+|Image URI external payment method |Enter the URL of an image to be displayed next to the payment method in the Kustom Checkout iframe. Ideally, use an image from a secure URL starting with https. Image size: 69×24 pixels.|
+
+Images for external payment methods are displayed here in the Kustom Checkout iframe:
+![Configuration: External Payment Method icons](https://wiki.fatchip.de/_media/public/kustom_extpayicon_en.png)
 
