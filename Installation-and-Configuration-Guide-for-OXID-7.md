@@ -79,7 +79,8 @@ In the eShop Admin main menu a new section “Kustom” appears on the left with
 
 For a detailed description of the various settings please refer to the tooltips [?] in the backend. 
 
-
+|   |   |
+|---|---|
 | Mode: | Choose between Playground (test operation) and Live (productive operation). Switch to productive only after successful integration tests and consultation with your Kustom Integration Manager. | 
 | Merchant ID / API username: | Enter your Kustom Merchant ID here. You received this in the welcome email from Kustom. This Merchant ID and the password apply globally for all countries unless you have received different Merchant IDs for individual countries, in which case you can add country-specific credentials below. | 
 | Password / API password: | Enter the password appropriate for the Merchant ID. You received this in the welcome email from Kustom. | 
