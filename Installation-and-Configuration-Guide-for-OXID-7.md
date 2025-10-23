@@ -1,3 +1,4 @@
+|----------------------------|------------------------------------------------------|
 | Module version             | 1.0.0 – as of 24.10.2025                             | 
 | Module name:               | Kustom Checkout for the OXID eShop 7                 | 
 | Module category:           | Payment methods / Payments                           |
