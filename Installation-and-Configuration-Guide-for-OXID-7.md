@@ -59,7 +59,7 @@ To update the Kustom Checkout module for OXID 7 perform the following steps:
 
 * Log in via sFTP/FTP to your server and switch to the root directory of the shop. 
 * Open the composer.json and change the specified version to the version to which you want to update. 
-
+![composer.json changes for update](https://wiki.fatchip.de/_media/public/kustom_update.png?w=600&tok=674d52)
 * Log in to the command line (CLI) and navigate to the root directory of the shop. 
 * Execute:
    ```
@@ -73,12 +73,12 @@ To update the Kustom Checkout module for OXID 7 perform the following steps:
 ### 4.1 Kustom menu
 
 In the eShop Admin main menu a new section “Kustom” appears on the left with several submenu entries. 
-
+![menue](https://wiki.fatchip.de/_media/public/kustom_menu_en.png)
 
 ### 4.2 General
 
 For a detailed description of the various settings please refer to the tooltips [?] in the backend. 
-
+![general menue](https://wiki.fatchip.de/_media/public/kustom_general_en.png)
 |   |   |
 |---|---|
 | Mode: | Choose between Playground (test operation) and Live (productive operation). Switch to productive only after successful integration tests and consultation with your Kustom Integration Manager. | 
@@ -107,6 +107,8 @@ On this page you can configure the Kustom Checkout-specific settings.
 
 For a detailed description of the various settings please refer to the tooltips [?]. 
 
+![configuration menue](https://wiki.fatchip.de/_media/public/kustom_config_en.png)
+
 |   |   |
 |---|---|
 | Default Shop Country: | Choose from the list the country for which the Kustom Checkout should be loaded by default until the customer has indicated his country. | 
@@ -132,6 +134,7 @@ For a detailed description of the various settings please refer to the tooltips 
 
 
 ## 4.4 Design Settings
+![Design settings menue](https://wiki.fatchip.de/_media/public/kustom_design_en.png)
 
 Here you can configure the design settings for use with the Kustom module for the OXID eShop. For a detailed description of the various settings please refer to the tooltips [?]. 
 
