@@ -45,7 +45,7 @@ To install the OXID 7 Kustom Checkout module carry out the following steps:
    ```
    composer require fatchip-gmbh/kustom-checkout-oxid7
    ```
-* Then activate the module via Extensions → Modules → “Kustom Checkout” → Base and click “Activate”. 
+* Then activate the module via _Extensions → Modules → “Kustom Checkout” → Overview_ and click **“Activate”**. 
 
 
 ## 3. Update
@@ -100,3 +100,52 @@ For a detailed description of the various settings please refer to the tooltips 
 | Set terms and conditions URI - mandatory: | Enter the URL to your GTC here. | 
 | URL for Cancellation rights - mandatory: | Enter the URL to your website page with explanation of the right of withdrawal. | 
 | URL for Shipping details - mandatory: | Enter the URL to your shipping details. | 
+
+## 4.3 Configuration
+
+On this page you can configure the Kustom Checkout-specific settings. 
+
+For a detailed description of the various settings please refer to the tooltips [?]. 
+
+|   |   |
+|---|---|
+| Default Shop Country: | Choose from the list the country for which the Kustom Checkout should be loaded by default until the customer has indicated his country. | 
+| Allow separate shipping address: | If you want to allow delivery to a separate delivery address, enable this switch. | 
+| Phone number mandatory: | If you require the phone number to be mandatory, activate this switch. Normally phone number is not mandatory for Kustom. Make sure this option is switched on if you have made the phone number a mandatory field under Admin → Master data → Basic settings → “Must” fields for customer registration. | 
+| Date of birth mandatory: | If you require the date of birth to be mandatory, activate this switch. Normally date of birth is not mandatory for Kustom. However this information is necessary to enable purchase by invoice or instalment. Make sure this option is switched on if you have made the date of birth a mandatory field under Admin → Master data → Basic settings → “Must” fields for customer registration. | 
+| Enable autofocus on Kustom Checkout iframe: | With the help of this switch you can make the Kustom IFrame automatically focused when the page with the Kustom Checkout loads. |
+| Add custom checkbox to Kustom Checkout iframe |  IFrame: You have the option to enable an additional checkbox inside the Kustom Checkout IFrame to offer the customer a) creation of a customer account, b) newsletter sign-up, or both. If the customer already has a customer account or is already subscribed to the newsletter, the text of the checkbox is automatically adjusted or the checkbox may be completely hidden. |
+| Do not show a Checkbox | activate or deactivate | 
+| Create Customer Account | activate or deactivate  | 
+| Subscribe to Newsletter | activate or deactivate  | 
+| Create Customer Account AND subscribe to Newsletter | activate or deactivate  | 
+| Order validation: |  | 
+| No validation: |  You can enable an additional verification of the shopping cart, which upon submitting the Kustom Checkout order once again checks the availability of the desired items to avoid errors from overselling. It is recommended to use the mode “Successful validation required”. | 
+| Perform validation, but ignore validation timeouts |  | 
+| Require successful validation  |  | 
+| Enable pre-filling: |  Enable automatic pre-filling of the Kustom Checkout IFrame with the data of the customer logged into the OXID eShop.  | 
+| Enable pre-filling notice:  | If the automatic pre-filling of the Kustom Checkout IFrame is active, then for certain countries a corresponding data protection notice must be displayed. This notice is activated via this switch.  | 
+| In Language: | For each shop language you can deposit corresponding URLs and texts. Select the appropriate language in the dropdown “In language”. |
+| Set terms and conditions URI - mandatory | Enter the URL to your General Terms & Conditions that will be linked in the Kustom Checkout IFrame. The URL must start with https:. |
+| URL for Cancellation rights - mandatory | : Enter the URL to your website with the explanation of the right of withdrawal. The URL must start with https:.  |
+| URL for Shipping details - mandatory | : These shipping notes will be displayed to the customer on the “Thank you” page after order completion.  |
+
+
+## 4.4 Design Settings
+
+Here you can configure the design settings for use with the Kustom module for the OXID eShop. For a detailed description of the various settings please refer to the tooltips [?]. 
+
+|   |   |
+|---|---|
+| Footer | Choose here whether the Kustom logo should be embedded in the footer of your shop. |
+| Kustom Checkout Design Options | with these settings you can adapt the look & feel of the Kustom Checkout IFrame to your shop layout. Leave the fields blank to use the Kustom standard color scheme. | 
+| Button: | Background color of the payment-button inside the Kustom Checkout IFrame | 
+| Button Text: |  Color of the text of the payment button in the Kustom Checkout IFrame | 
+| Checkbox: | Background color of the check-boxes inside the Kustom Checkout IFrame | 
+| Checkbox Checkmark: | Color of the check-mark inside check-boxes in the Kustom Checkout IFrame| 
+| Header: | Color of the headings/titles inside the Kustom Checkout IFrame| 
+| Link: | Color of the links inside the Kustom Checkout IFrame | 
+| Border Radius: | With this setting you can determine the degree of rounding of the border of the Kustom Checkout IFrame. Tip: Click one of the color fields to open a convenient color-picker so that the hexadecimal color code is automatically entered. The radius setting immediately affects the input field itself so you can see how the chosen radius will look in the frontend. | 
+
+
+
