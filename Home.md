@@ -1,3 +1,6 @@
+# Editing Installation and Configuration Guide
+
+
 |   |   |
 |----------------------------|------------------------------------------------------|
 | Module version             | 1.0.0 – as of 24.10.2025                             | 
