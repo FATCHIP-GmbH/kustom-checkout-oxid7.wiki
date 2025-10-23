@@ -1,14 +1,9 @@
-| Module version | 1.0.0 – as of 24.10.2025| 
-
-| Module name: | Kustom Checkout for the OXID eShop 7| 
-
-| Module category: | Payment methods / Payments|
-
-| Module provider: | Kustom AB – Brahegatan 10 – 114 37 Stockholm, Sweden| 
-
-| Development of the module: | Fatchip GmbH (Mail: support@fatchip.de)| 
-
-| Kustom Merchant Support: | support@kustom.co| 
+| Module version             | 1.0.0 – as of 24.10.2025                             | 
+| Module name:               | Kustom Checkout for the OXID eShop 7                 | 
+| Module category:           | Payment methods / Payments                           |
+| Module provider:           | Kustom AB – Brahegatan 10 – 114 37 Stockholm, Sweden | 
+| Development of the module: | Fatchip GmbH (Mail: support@fatchip.de)              | 
+| Kustom Merchant Support:   | support@kustom.co                                    | 
 
 ## 1. Feature Overview
 ### 1.1 Function description
