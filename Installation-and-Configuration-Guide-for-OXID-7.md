@@ -193,3 +193,124 @@ Under the menu item "External Payment Methods," all payment types that you have 
 Images for external payment methods are displayed here in the Kustom Checkout iframe:
 ![Configuration: External Payment Method icons](https://wiki.fatchip.de/_media/public/kustom_extpayicon_en.png)
 
+
+### 4.6 External Merchant Methods
+
+Enable the functions on this page only if you have been instructed accordingly by your Kustom Integration Manager. 
+
+“Kustom Extra Merchant Data” refers to additional information about your customers which may be automatically transmitted by your shop to Kustom for better risk assessment. 
+
+![Configuration: External Merchant Methods ](https://wiki.fatchip.de/_media/public/kustom_extmerch_en.png)
+
+With “Customer Account Info” information about the customer account is transmitted to Kustom: when the account was created, when it was last changed. 
+
+
+The “Payment History Full” transmits information about the number and sums of a customer’s purchases, the date of first and last purchases as well as the payment method used. If you transmit this information to Kustom, please assign for each payment method in the shop once which type of payment it is and whether and how such orders are reported as paid to Kustom. 
+
+
+#### Metadata
+
+Using the pass-through field “merchant_data” you can if needed transmit individual additional information for an order to Kustom. You can later access these data via the API when you retrieve the order data from Kustom. You can transmit here for example a simple string but also a complex JSON structure as a string to Kustom. 
+
+
+If the corresponding switch is set in the admin backend, the method getPassThroughField() of the class KustomPassThrough is executed. This class returns an empty response by default. To transmit individual information to Kustom you need to override this class using your own module. 
+
+
+This is the simplest way to transmit additional information to Kustom. More details can be found in the developer documentation. 
+
+
+Here is an example for an individual extension module:
+```
+class your_module_pass_through extends your_module_pass_through_parent
+{
+    public function getPassThroughField()
+    {
+        $mainData = "any custom string";
+        return $mainData;
+    }
+}
+```
+
+Your module must be registered in your shop via Metadata.php. 
+
+
+#### Further Attachments
+
+Another, somewhat more complex way to transmit additional information to Kustom is to extend the Kustom module with an individual module so that further information packages such as Travel, Event, Voucher or Subscription are transmitted to Kustom. 
+
+
+Here is an example for an individual extension module:
+```
+class your_module_Kustom_emd extends your_module_Kustom_emd_parent
+{
+    public function getAttachments($oxUser)
+    {
+        $mainData = parent::getAttachments($oxUser);
+        $myEMDData = array(
+            'your_custom_info' => array(
+                'example_field' => 'example data'
+            )
+        );
+        return array_merge($mainData, $myEMDData);
+    }
+}
+```
+
+Your module must be registered via Metadata.php in your shop. 
+
+
+### 4.7 Shipping Methods
+
+Under the menu item “Shipping Methods” in the Kustom menu section you will find the assignment of shipping methods to the shipping methods defined by Kustom for the Kustom Checkout. 
+
+![Configuration: Shipping Methods ](https://wiki.fatchip.de/_media/public/kustom_shipping_en.png)
+
+Here you inform Kustom that for example a shipping method “Pick-up” previously defined in OXID corresponds to the Kustom method “PickUpStore”. This mapping of the shipping methods created in OXID to the usual Kustom designations is entered once here for all shipping methods. 
+
+
+The assignment of the shipping methods is optional. You can also leave the selection empty. However, an accurate assignment makes risk assessment by Kustom easier and helps customer service in the event of questions about an order. 
+
+
+If you support delivery to a DHL Packstation, an assignment is required as described in the next point:
+
+#### DHL Packstation
+
+The shipping-methods assignment is also used to determine which DHL shipping methods allow delivery to DHL Packstations. If you do not wish to offer Packstation deliveries, choose “Postal”. If you do wish to deliver to Packstations, choose “Postal + DHLPackstation”. 
+
+
+### 5. Activation of the Kustom Checkout
+#### 5.1 Maintain credentials
+
+To activate the Kustom Checkout, you must enter your Merchant ID or API-username and the corresponding password under the menu item _Kustom → General_. 
+
+
+#### 5.2 Maintain legal notices
+
+The following fields must (per selectable language) be filled under menu item Kustom → General and under Kustom → Configuration: 
+* Set terms and conditions URI - mandatory
+* URL for Cancellation rights - mandatory
+* URL for Shipping details - mandatory
+
+
+#### 5.3 Technical prerequisite for activation
+
+For correct activation of the Kustom Checkout the variables $this->sSSLShopURL and $this->sAdminSSLURL must be configured in the file config.inc.php. 
+
+```
+$this->sShopURL     = 'https://YOUR-SHOP.URL';     // eShop base url, required
+$this->sSSLShopURL  = 'https://YOUR-SHOP.URL';     // eShop SSL url, required for Kustom-Checkout
+$this->sAdminSSLURL = 'https://YOUR-SHOP.URL/admin'; // eShop Admin SSL url, required for Kustom-Checkout
+```
+
+Log in to the command line (CLI), navigate to the shop’s root directory /source and edit config.inc.php. 
+
+
+#### 5.4 Maintain the payment method
+
+Then navigate to _Shop settings → Payment methods_ and activate the payment method **“Kustom Checkout”** and maintain the country-assignment for the Kustom Checkout under the _“Countries”_ tab. 
+
+
+#### 5.5 Maintain shipping methods
+
+Ensure that the payment method **“Kustom Checkout”** is assigned in your shipping methods under _Shop settings → Shipping methods → Select shipping method → Tab Payment_. 
+
