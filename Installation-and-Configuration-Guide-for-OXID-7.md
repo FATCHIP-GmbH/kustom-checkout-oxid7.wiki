@@ -89,7 +89,7 @@ For a detailed description of the various settings please refer to the tooltips 
 | Merchant ID / API username: | Enter the Merchant ID/API username for this country. |
 | Password / API password: | Enter the corresponding password/API password for this country. |
 | Enable logging: | Enable the logging function so that all API communication with Kustom is recorded in the MySQL table tcKustom_logs. This can be useful for analysis or error-fixing. In productive operation it should be switched off, because large log volumes may accumulate and sensitive data might be stored. | 
-| Send additional product data to Kustom?| 
+| Send additional product data to Kustom?| |
 | Product URLs: | Send the URLs of the article detail pages of the products in your customers’ shopping baskets to Kustom so that Kustom can link to your articles in the Kustom Portal. | 
 | Image URLs: | Send the URLs of the article images of the products in your customers’ shopping baskets to Kustom so that Kustom can display them in the Kustom Portal. | 
 | Enable anonymization: | Enable anonymization to hide the actual product names in the shopping basket from Kustom. This is recommended for online pharmacies for example, but should only be done after consultation with your Kustom Integration Manager. | 
