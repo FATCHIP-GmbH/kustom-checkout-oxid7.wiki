@@ -1,4 +1,4 @@
-# Editing Installation and Configuration Guide
+# Installation and Configuration Guide
 
 
 |   |   |
