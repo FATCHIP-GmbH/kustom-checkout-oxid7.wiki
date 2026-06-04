@@ -3,7 +3,7 @@
 
 |   |   |
 |----------------------------|------------------------------------------------------|
-| Module version             | 1.1.1 – as of 06.03.2026                             | 
+| Module version             | 1.1.2 – as of 26.05.2026                             | 
 | Module name:               | Kustom Checkout for the OXID eShop 7                 | 
 | Module category:           | Payment methods / Payments                           |
 | Module provider:           | Kustom AB – Brahegatan 10 – 114 37 Stockholm, Sweden | 
@@ -22,7 +22,7 @@ For use of the OXID 7 Kustom Checkout module the following system prerequisites 
 
 * Installed and operational OXID eShop version 7.0 or higher
 * Kustom merchant account
-* PHP version from 8.0 up to 8.4
+* PHP version from 8.0 up to 8.5
 * Shop must run with an SSL certificate and the https-address must be stored in the shop-config
 * For automatic payment-status updates the shop must be externally reachable
 * The server on which the OXID 7 Kustom Checkout module for the OXID eShop is to be used must naturally meet the OXID server and system requirements: https://docs.oxid-esales.com/eshop/de/7.1/installation/neu-installation/server-und-systemvoraussetzungen.html
