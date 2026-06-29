@@ -3,7 +3,7 @@
 
 |   |   |
 |----------------------------|------------------------------------------------------|
-| Module version             | 1.1.2 – as of 26.05.2026                             | 
+| Module version             | 1.1.3 – as of 29.06.2026                             | 
 | Module name:               | Kustom Checkout for the OXID eShop 7                 | 
 | Module category:           | Payment methods / Payments                           |
 | Module provider:           | Kustom AB – Brahegatan 10 – 114 37 Stockholm, Sweden | 
