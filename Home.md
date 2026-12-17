@@ -3,7 +3,7 @@
 
 |   |   |
 |----------------------------|------------------------------------------------------|
-| Module version             | 1.1.6 – as of 06.10.2026                             | 
+| Module version             | 1.2.0 – as of 17.12.2026                             | 
 | Module name:               | Kustom Checkout for the OXID eShop 7                 | 
 | Module category:           | Payment methods / Payments                           |
 | Module provider:           | Kustom AB – Brahegatan 10 – 114 37 Stockholm, Sweden | 
@@ -280,6 +280,63 @@ If you support delivery to a DHL Packstation, an assignment is required as descr
 
 The shipping-methods assignment is also used to determine which DHL shipping methods allow delivery to DHL Packstations. If you do not wish to offer Packstation deliveries, choose “Postal”. If you do wish to deliver to Packstations, choose “Postal + DHLPackstation”. 
 
+### 4.8 On-Site Messaging
+
+Under the **"On-Site Messaging"** menu item, you can configure which of the shipping and payment methods available in the Kustom Checkout should be displayed using the Kustom On-Site Elements.
+
+[image](https://wiki.fatchip.de/_media/public/kustom-on-site-messaging_en.png)
+
+To configure this feature, log in to the Kustom Portal and register your domain at [https://portal.kustom.co/apps/elements](https://portal.kustom.co/apps/elements "https://portal.kustom.co/apps/elements").
+
+Then copy the installation script and paste it into the **Complete Elements Script from the Portal** field in the OXID Admin.
+
+[image](https://wiki.fatchip.de/_media/public/kustom-elements.png)
+
+In the **"On-Site Messaging"** admin section, you can also configure which payment and shipping methods should be included or excluded, as well as specify where the On-Site Messages should be displayed in your shop.
+
+Simply toggle the following four options on or off:
+
+- Payment methods on product pages
+- Payment methods on the shopping cart page
+- Shipping methods on product pages
+- Shipping methods on the shopping cart page
+
+### 4.9 Express Checkout
+
+Under the **"Express Checkout"** menu item, you can configure the Kustom Shipping Assistant (TMS) integration and control where Express Checkout buttons are displayed in your shop.
+
+[image](https://wiki.fatchip.de/_media/public/kustom-express-checkout_en.png)
+
+#### Kustom Shipping Assistant (TMS)
+
+To use the Kustom Shipping Assistant, you must first configure your shop as a TMS provider in the [Kustom Portal](https://portal.playground.kustom.co/apps/shipping).
+
+Follow these steps:
+
+1. Click “Create TMS”, enter any name, and use the provided URL.
+2. Add a profile with any name, select the TMS you just created, and enter the identifier and key you set above. Enable “Naming controlled by TMS”.
+3. Enable the “Global” country for the profile.
+
+You can then enter the access credentials in your shop administration.
+
+| Setting | Description |
+|---|---|
+| TMS URL | URL of the TMS provider created in the Kustom Portal. |
+| TMS Identifier | The identifier defined when creating the profile. |
+| TMS Key | The key defined when creating the profile. |
+
+#### Express Checkout Buttons
+
+To integrate the Express Checkout buttons into your shop, you must first register your shop domain in the [Kustom Portal](https://portal.playground.kustom.co/apps/elements).
+
+Then copy the complete Elements script from the portal and enter it in your shop administration.
+
+| Setting | Description |
+|---|---|
+| Complete Portal Elements script | Enter the complete Elements script provided by the Kustom Portal. |
+| Express checkout button on product pages | Enables the display of the Express Checkout button on product detail pages. |
+| Express checkout button on the basket page | Enables the display of the Express Checkout button on the shopping cart page. |
+| Express checkout button in the mini basket | Enables the display of the Express Checkout button in the mini cart. |
 
 ### 5. Activation of the Kustom Checkout
 #### 5.1 Maintain credentials
