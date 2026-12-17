@@ -309,21 +309,19 @@ Under the **"Express Checkout"** menu item, you can configure the Kustom Shippin
 
 #### Kustom Shipping Assistant (TMS)
 
-To use the Kustom Shipping Assistant, you must first configure your shop as a TMS provider in the [Kustom Portal](https://portal.playground.kustom.co/apps/shipping).
+To use the Kustom Shipping Assistant, first create the access credentials in the shop administration:
 
-Follow these steps:
+| **Setting** | **Description** |
+| :--- | :--- |
+| TMS URL | URL of the TMS endpoint to be copied. |
+| TMS identifier | Define your access credentials for the TMS endpoint here. |
+| TMS key | Define your access credentials for the TMS endpoint here. |
 
-1. Click “Create TMS”, enter any name, and use the provided URL.
-2. Add a profile with any name, select the TMS you just created, and enter the identifier and key you set above. Enable “Naming controlled by TMS”.
-3. Enable the “Global” country for the profile.
+Next, configure your shop as a TMS provider in the Kustom Portal at [https://portal.kustom.co/apps/shipping](https://portal.kustom.co/apps/shipping "https://portal.kustom.co/apps/shipping").
 
-You can then enter the access credentials in your shop administration.
-
-| Setting | Description |
-|---|---|
-| TMS URL | URL of the TMS provider created in the Kustom Portal. |
-| TMS Identifier | The identifier defined when creating the profile. |
-| TMS Key | The key defined when creating the profile. |
+1. Click on "Add New" and then select "Create TMS". Enter any name and paste the TMS URL provided in the OXID administration.
+2. Create a profile with any name. Select the TMS you just created and enter the identifier and key you defined in the OXID administration. Also, enable the option "Naming is controlled by TMS".
+3. Enable the country "Global" for the profile.
 
 #### Express Checkout Buttons
 
