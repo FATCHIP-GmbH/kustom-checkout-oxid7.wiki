@@ -284,13 +284,13 @@ The shipping-methods assignment is also used to determine which DHL shipping met
 
 Under the **"On-Site Messaging"** menu item, you can configure which of the shipping and payment methods available in the Kustom Checkout should be displayed using the Kustom On-Site Elements.
 
-[image](https://wiki.fatchip.de/_media/public/kustom-on-site-messaging_en.png)
+![image](https://wiki.fatchip.de/_media/public/kustom-on-site-messaging_en.png)
 
 To configure this feature, log in to the Kustom Portal and register your domain at [https://portal.kustom.co/apps/elements](https://portal.kustom.co/apps/elements "https://portal.kustom.co/apps/elements").
 
 Then copy the installation script and paste it into the **Complete Elements Script from the Portal** field in the OXID Admin.
 
-[image](https://wiki.fatchip.de/_media/public/kustom-elements.png)
+![image](https://wiki.fatchip.de/_media/public/kustom-elements.png)
 
 In the **"On-Site Messaging"** admin section, you can also configure which payment and shipping methods should be included or excluded, as well as specify where the On-Site Messages should be displayed in your shop.
 
@@ -305,7 +305,7 @@ Simply toggle the following four options on or off:
 
 Under the **"Express Checkout"** menu item, you can configure the Kustom Shipping Assistant (TMS) integration and control where Express Checkout buttons are displayed in your shop.
 
-[image](https://wiki.fatchip.de/_media/public/kustom-express-checkout_en.png)
+![image](https://wiki.fatchip.de/_media/public/kustom-express-checkout_en.png)
 
 #### Kustom Shipping Assistant (TMS)
 
