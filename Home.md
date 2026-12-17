@@ -296,10 +296,10 @@ In the **"On-Site Messaging"** admin section, you can also configure which payme
 
 Simply toggle the following four options on or off:
 
-- Payment methods on product pages
-- Payment methods on the shopping cart page
-- Shipping methods on product pages
-- Shipping methods on the shopping cart page
+- Payment display on product pages
+- Payment display on the basket page
+- Delivery display on product pages
+- Delivery display on the basket page
 
 ### 4.9 Express Checkout
 
